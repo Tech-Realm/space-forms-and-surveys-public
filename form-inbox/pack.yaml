@@ -1,0 +1,29 @@
+name: "form-inbox"
+version: "1.0.0"
+category: "enterprise"
+summary: "Take a website form submission safely (validation, honeypot, rate of fill) into a CSV or Google Sheet"
+needs: {"env": [], "tools": ["python3", "docker"]}
+tested_with: ["claude-opus-4"]
+license: "MIT"
+rights: "Our own spec, glue code and synthetic fixtures (TechRealm), MIT; upstream projects are referenced by repo + pinned version, not copied"
+status: "tested"
+public_candidate: true
+level: L2
+outcome_id: "form-inbox"
+outcome: "Take a website form submission safely (validation, honeypot, rate of fill) into a CSV or Google Sheet"
+inputs: "see spec/SPEC.md Steps; fixtures in outcome/fixtures"
+tools: "python3, docker"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verifies: "inbox"
+evidence: "outcome/results.json (run r_ca02ed5d56, route local-csv, 2026-12-04; 1 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.72s local compute per run, API $0 (free route local-csv)"
+compatibility: "macOS 15 + Python 3.9+ (author machine); Linux expected, untested"
+routes:
+  - {"id": "local-csv", "cost": "free", "run": "python3 code/form_inbox.py serve code/form.json out/inbox.csv --port 8091", "needs": {"tools": ["python3"]}, "note": "binds 127.0.0.1; publish through a Cloudflare tunnel"}
+  - {"id": "formbricks", "cost": "local", "needs": {"tools": ["docker"]}, "note": "full survey app (formbricks-self-host)"}
+  - {"id": "apps-script-sheet", "cost": "free", "needs": {"tools": ["python3"]}, "note": "set SHEETS_WEBAPP_URL in the shell to also forward rows to our Apps Script web app (documents/spreadsheets-apps-script)"}
+paid_required: false
+own_route: local-csv
+authored_by: agent:content

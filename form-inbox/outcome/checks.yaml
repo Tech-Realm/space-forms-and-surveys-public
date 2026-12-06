@@ -1,0 +1,4 @@
+checks:
+  - {"name": "inbox", "run": "python3 code/form_inbox.py selftest code/form.json", "expect_stdout": "FORM OK", "timeout": 60}
+rubric:
+  - "The outcome works for a real user: Take a website form submission safely (validation, honeypot, rate of fill) into a CSV or Google Sheet"

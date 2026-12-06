@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.19
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:29:54",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_050e546813",
+        "secs": 0.12
+      },
+      {
+        "at": "2026-12-04T10:12:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_1b2bad316f",
+        "secs": 0.2
+      },
+      {
+        "at": "2026-12-04T17:57:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_7f236af01b",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T17:57:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_2c3bbc18dd",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T17:57:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_a342a718eb",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T18:09:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_f9ef030f00",
+        "secs": 0.25
+      },
+      {
+        "at": "2026-12-04T18:09:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_fd8fc276e3",
+        "secs": 0.62
+      },
+      {
+        "at": "2026-12-04T18:09:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_1066a9b015",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-06T14:54:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-reference",
+        "run": "r_d00260fa45",
+        "secs": 0.13
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "stdlib-reference",
+    "run": "r_d00260fa45",
+    "secs": 0.13,
+    "total": 2
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "honeypot": "website",
+ "min_fill_secs": 3,
+ "thanks": "/thanks",
+ "fields": [
+  {
+   "name": "name",
+   "required": true,
+   "max_len": 120
+  },
+  {
+   "name": "email",
+   "required": true,
+   "type": "email"
+  },
+  {
+   "name": "topic",
+   "required": true,
+   "options": [
+    "sales",
+    "support",
+    "partnership"
+   ]
+  },
+  {
+   "name": "message",
+   "required": true,
+   "max_len": 4000
+  }
+ ]
+}

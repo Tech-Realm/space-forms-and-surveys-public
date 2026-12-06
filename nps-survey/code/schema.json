@@ -1,0 +1,21 @@
+{
+ "id_prefix": "RSP",
+ "state_field": null,
+ "fields": {
+  "survey": {
+   "required": true
+  },
+  "respondent": {},
+  "score": {
+   "required": true,
+   "type": "number",
+   "min": 0,
+   "max": 10
+  },
+  "comment": {},
+  "submitted_at": {
+   "type": "datetime",
+   "required": true
+  }
+ }
+}

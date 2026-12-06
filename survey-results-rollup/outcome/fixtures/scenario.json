@@ -1,0 +1,93 @@
+{
+ "steps": [
+  {
+   "op": "create",
+   "record": {
+    "response": "r1",
+    "question": "q1-channel",
+    "answer": "WhatsApp"
+   }
+  },
+  {
+   "op": "create",
+   "record": {
+    "response": "r2",
+    "question": "q1-channel",
+    "answer": "Email"
+   }
+  },
+  {
+   "op": "create",
+   "record": {
+    "response": "r3",
+    "question": "q1-channel",
+    "answer": "WhatsApp"
+   }
+  },
+  {
+   "op": "create",
+   "record": {
+    "response": "r1",
+    "question": "q2-ease",
+    "answer": "4",
+    "rating": 4
+   }
+  },
+  {
+   "op": "create",
+   "record": {
+    "response": "r2",
+    "question": "q2-ease",
+    "answer": "5",
+    "rating": 5
+   }
+  },
+  {
+   "op": "create",
+   "record": {
+    "response": "r3",
+    "question": "q2-ease",
+    "answer": "3",
+    "rating": 3
+   }
+  },
+  {
+   "op": "metric",
+   "name": "rollup",
+   "args": {
+    "by": "answer",
+    "where": {
+     "question": "q1-channel"
+    }
+   },
+   "expect": {
+    "rollup": {
+     "WhatsApp": 2,
+     "Email": 1
+    }
+   }
+  },
+  {
+   "op": "metric",
+   "name": "average",
+   "args": {
+    "field": "rating",
+    "where": {
+     "question": "q2-ease"
+    }
+   },
+   "expect": {
+    "average": 4.0,
+    "n": 3
+   }
+  },
+  {
+   "op": "export",
+   "format": "csv",
+   "file": "answers.csv",
+   "expect": {
+    "rows": 6
+   }
+  }
+ ]
+}
