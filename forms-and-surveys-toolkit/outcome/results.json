@@ -1,0 +1,33 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.8
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-06T16:17:17",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local",
+        "run": "r_dc2cf61ae4",
+        "secs": 0.8
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 5,
+    "reliability": {
+      "ok": 1,
+      "total": 1
+    },
+    "route": "local",
+    "run": "r_dc2cf61ae4",
+    "secs": 0.8,
+    "total": 5
+  }
+}

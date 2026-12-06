@@ -1,0 +1,8 @@
+checks:
+  - {"name": "form-inbox.inbox", "run": "cd tools/form-inbox && { python3 code/form_inbox.py selftest code/form.json ; }", "expect_stdout": "FORM OK", "timeout": 60}
+  - {"name": "nps-survey.reference-flow", "run": "cd tools/nps-survey && { python3 code/refflow.py scenario code/schema.json outcome/fixtures/scenario.json --out outcome/out ; }", "expect_stdout": "FLOW OK"}
+  - {"name": "nps-survey.export-readable", "run": "cd tools/nps-survey && { python3 -c \"import glob,os;fs=glob.glob('outcome/out/*.csv')+glob.glob('outcome/out/*.json');assert fs and all(os.path.getsize(f)>20 for f in fs);print('EXPORTS',len(fs))\" ; }", "expect_regex": "EXPORTS [1-9]"}
+  - {"name": "survey-results-rollup.reference-flow", "run": "cd tools/survey-results-rollup && { python3 code/refflow.py scenario code/schema.json outcome/fixtures/scenario.json --out outcome/out ; }", "expect_stdout": "FLOW OK"}
+  - {"name": "survey-results-rollup.export-readable", "run": "cd tools/survey-results-rollup && { python3 -c \"import glob,os;fs=glob.glob('outcome/out/*.csv')+glob.glob('outcome/out/*.json');assert fs and all(os.path.getsize(f)>20 for f in fs);print('EXPORTS',len(fs))\" ; }", "expect_regex": "EXPORTS [1-9]"}
+rubric:
+  - "Each tool's result is correct on a file of your own."

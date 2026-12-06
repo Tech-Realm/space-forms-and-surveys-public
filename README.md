@@ -9,9 +9,7 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [form-inbox](form-inbox/) | 1.0.0 | Take a website form submission safely (validation, honeypot, rate of fill) into a CSV or Google Sheet | - | L2 test-verified · 1/1 via local-csv · reliability 8/8 |
-| [nps-survey](nps-survey/) | 1.0.0 | Collect NPS (0-10) answers, reject bad scores, compute NPS and export | - | L2 test-verified · 2/2 via stdlib-reference · reliability 8/8 |
-| [survey-results-rollup](survey-results-rollup/) | 1.0.0 | Summarise survey answers: counts per option and average ratings per question, then export | - | L2 test-verified · 2/2 via stdlib-reference · reliability 8/8 |
+| [forms-and-surveys-toolkit](forms-and-surveys-toolkit/) | 1.0.0 | 3 small forms & surveys tools in one pack, each with its own spec, fixture and check: form-inbox, nps-survey, survey-results-rollup. | - | L1 executed · 5/5 via local · reliability 1/1 |
 
 Keys this space uses (names only; values stay in each user's vault): none
 
